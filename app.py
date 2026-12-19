@@ -19,7 +19,7 @@ number = st.slider("Number of Questions", 1, 10, 5)
 
 key=st.secrets['GROQ_API_KEY']
 
-prompt="Give + " str(number) " + Frequently asked Interview Questions with Answers for the job role "+ role + " with " + difficulty + "difficulty level"
+prompt="Give " + str(number) + "  Frequently asked Interview Questions with Answers for the job role "+ role + " with " + difficulty + "difficulty level"
 
 client = Groq(api_key=key)
 
