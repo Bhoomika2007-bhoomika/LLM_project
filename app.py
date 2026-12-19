@@ -11,4 +11,8 @@ st.caption("This application geneates Questions and answers for interviews")
 
 role = st.selectbox("Job role",["Python Developer","ML Developer","Data Analyst","Software Engineer","Devops Engineer","Network Engineer"])
 
-role=st.selectbox("difficulty",["Beginner","Intermediate","Advanced"])
+difficulty=st.selectbox("Difficulty",["Beginner","Intermediate","Advanced"])
+
+model=st.selectionbox("Model",["qwen/qwen3.8-27b","openai/gpt-oss-20b","openai/gpt-oss-120b"])
+
+key=st.secrets['GROQ_API_KEY']
