@@ -42,13 +42,14 @@ with st.sidebar:
         st.write("College: Shridevi Institute of Engineering")
         st.write("Year: 3rd Year")
         st.write("CGPA: 9.05")
+        st.write("Hobbies:Travelling,Cooking and listening to music")
 
         st.divider()
 
         st.subheader("💡 Interests")
         st.write("Generative AI, Agentic AI, Deep Learning")
 
-        st.success("Thank you for visiting my profile! 😊")
+      
     
 
 role = st.selectbox("Job role",["Python developer","ML Developer","Data Analyst","Software Engineer","Devops Engineer","Network Engineer"])
