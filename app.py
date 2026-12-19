@@ -49,7 +49,7 @@ elif page == "Profile":
     - Continuous Learning
     """)
 
-    st.success("Thank you for visiting my profile! 😊")
+    
 
 role = st.selectbox("Job role",["Python developer","ML Developer","Data Analyst","Software Engineer","Devops Engineer","Network Engineer"])
 
