@@ -8,25 +8,48 @@ st.title("AI Interview Assistant")
 st.caption("Launched by Bhoomika T")
 
 st.caption("This application geneates Questions and answers for interviews")
-page = st.sidebar.radio("Menu", ["Page Information", "Profile Information"])
+elif page == "Profile":
+    st.title("Welcome to My Profile! 👋")
+    st.subheader("Hello, I'm Fiza!")
 
-if page == "Page Information":
-    st.sidebar.write("Welcome to AI Interview Assistant!")
-    st.sidebar.write("This application helps students and job seekers prepare for technical interviews.")
-    st.sidebar.write("Features:")
-    st.sidebar.write("• Generate interview questions and answers.")
-    st.sidebar.write("• Choose different job roles.")
-    st.sidebar.write("• Select Beginner, Intermediate or Advanced difficulty.")
-    st.sidebar.write("• Generate 1 to 10 questions.")
-    st.sidebar.write("• Uses Groq AI models for generating responses.")
-    st.sidebar.write("Goal: Improve interview preparation and technical knowledge.")
+    st.write("""
+    Welcome to my personal profile.
 
-else:
-    st.sidebar.write("Name: Bhoomika T")
-    st.sidebar.write("Role: Python Developer")
-    st.sidebar.write("Project: AI Interview Assistant")
-    st.sidebar.write("Technology: Python, Streamlit, Groq API")
+    I am a passionate and enthusiastic engineering student
+    currently pursuing my B.E. in Artificial Intelligence
+    and Machine Learning.
 
+    I am interested in exploring Artificial Intelligence,
+    Machine Learning, Generative AI and Agentic AI.
+    I enjoy learning new technologies, building hands-on
+    projects and improving my knowledge and skills.
+
+    I believe in continuous learning and growing through
+    practical experience.
+    """)
+
+    st.divider()
+
+    st.subheader("🎓 Academic Details")
+    st.write("**Name:BHOOMIKA T")
+    st.write("**USN:1SV24AI006")
+    st.write("**Department: Artificial Intelligence & Machine Learning")
+    st.write("**College: Shridevi Institute of Engineering")
+    st.write("**Year:** 3rd Year")
+    st.write("**CGPA:9.05")
+
+    st.divider()
+
+    st.subheader("💡 Interests")
+    st.write("""
+    - Generative AI
+    - Agentic AI
+    - Deep Learning
+    - Artificial Intelligence
+    - Continuous Learning
+    """)
+
+    st.success("Thank you for visiting my profile! 😊")
 
 role = st.selectbox("Job role",["Python developer","ML Developer","Data Analyst","Software Engineer","Devops Engineer","Network Engineer"])
 
