@@ -11,7 +11,8 @@ st.caption("This application geneates Questions and answers for interviews")
 
 st.sidebar.title("Page Information")
 st.sidebar.write("AI Interview Assistant - Generate interview questions and answers.")
-st.sidebar.write("Profile: Bhoomika T | 5th sem | AI&ML | 1SV24AI006 | 9.05 |")
+st.sidebar.title("Profile")
+st.sidebar.write(" Bhoomika T | 5th sem | AI&ML | 1SV24AI006 | 9.05 |")
 
 role = st.selectbox("Job role",["Python developer","ML Developer","Data Analyst","Software Engineer","Devops Engineer","Network Engineer"])
 
