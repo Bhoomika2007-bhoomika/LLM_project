@@ -11,4 +11,4 @@ st.caption("This application geneates Questions and answers for interviews")
 
 role = st.selectbox("Job role",["Python Developer","ML Developer","Data Analyst","Software Engineer","Devops Engineer","Network Engineer"])
 
-role=st.selectbox("difficulty",["Begineer","Intermediate","Advanced"])
+role=st.selectbox("difficulty",["Beginner","Intermediate","Advanced"])
