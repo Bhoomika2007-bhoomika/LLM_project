@@ -32,7 +32,8 @@ if st.button("Generate"):
       {
         "role":"user",
         "content":prompt
-      }]
+      }],
     temperature=0.3
   )
+  
   
