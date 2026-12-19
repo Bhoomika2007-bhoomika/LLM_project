@@ -23,7 +23,7 @@ with st.sidebar:
 
     elif page == "Profile":
         st.title("Welcome to My Profile! 👋")
-        st.subheader("Hello, I'm Fiza!")
+        st.subheader("Hello, I'm Bhoomika T!")
 
         st.write("""
         I am a passionate engineering student pursuing
@@ -36,12 +36,12 @@ with st.sidebar:
         st.divider()
 
         st.subheader("🎓 Academic Details")
-        st.write("Name: Fiza")
-        st.write("USN: Your USN")
+        st.write("Name: Bhoomika T")
+        st.write("USN: 1SV24AI006")
         st.write("Department: AI & ML")
         st.write("College: Shridevi Institute of Engineering")
         st.write("Year: 3rd Year")
-        st.write("CGPA: Your CGPA")
+        st.write("CGPA: 9.05")
 
         st.divider()
 
